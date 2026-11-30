@@ -1,0 +1,6 @@
+﻿streamlit==1.64.0
+opencv-python==5.0.0.93
+numpy==2.3.5
+ultralytics==8.4.151
+insightface==2.1
+easyocr==1.7.2

@@ -1,0 +1,56 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ocr_env/
+
+# Datasets and test footage
+IBVAP_ANPR_DATASET/
+videos/
+results/
+events/
+images/
+face_enrollelment/
+
+# Biometric database and application data
+models/
+ibvap.db
+events.json
+
+# Model weights
+*.pt
+*.onnx
+
+# ANPR evaluation data (retain evaluation code and README)
+anpr_evaluation/images/
+anpr_evaluation/results/
+anpr_evaluation/ground_truth*.csv
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local face enrollment images
+face_enrollment/
+
+# Generated ANPR images and character crops
+anpr/*.jpg
+anpr/*.png
+anpr/*.webp
+anpr/normalized_characters/
+anpr/segmented_characters/
+
+# Generated face-detection output
+face_detection_result.jpg
