@@ -49,7 +49,6 @@ The Streamlit dashboard provides the following sections:
 ### Vehicle Owner Registry
 ![Vehicle Owner Registry](screenshots/vehicle-owner-registry.png)
 
-
 ## Technology Stack
 
 - **Programming Language:** Python
