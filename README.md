@@ -35,6 +35,20 @@ The Streamlit dashboard provides the following sections:
 | Metrics Summary | Displays surveillance metrics |
 | Engine Status | Shows system engine status |
 
+## Screenshots
+
+### Dashboard Overview
+![IVSEAS Dashboard](screenshots/dashboard-overview.png)
+
+### Event Monitoring
+![Event Monitoring](screenshots/event-monitoring.png)
+
+### Restricted Zone Manager
+![Restricted Zone Manager](screenshots/restricted-zone-manager.png)
+
+### Vehicle Owner Registry
+![Vehicle Owner Registry](screenshots/vehicle-owner-registry.png)
+
 ## Technology Stack
 
 - **Programming Language:** Python
