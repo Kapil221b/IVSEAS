@@ -160,6 +160,17 @@ This project may process identifiable video footage, faces, and vehicle registra
 - Follow applicable privacy laws and institutional policies.
 - Treat automated detections as indicators for human review, not as proof of wrongdoing.
 
+## Screenshots
+
+### Dashboard Overview
+![IVSEAS Dashboard](screenshots/dashboard-overview.png)
+
+### Event Monitoring
+![Event Monitoring](screenshots/event-monitoring.png)
+
+### ANPR Results
+![ANPR Results](screenshots/anpr-results.png)
+
 ## Disclaimer
 
 IVSEAS is an academic software project developed for learning and demonstration purposes. Its outputs may be inaccurate or incomplete and should be independently reviewed before any consequential action is taken.
